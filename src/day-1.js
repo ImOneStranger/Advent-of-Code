@@ -1,5 +1,5 @@
 const fs = require('fs')
-const input = fs.readFileSync('./src/input-1.txt', 'utf8').split('\r\n');
+const input = fs.readFileSync('./src/input-1.txt', 'utf8').split('\r\n')
 let array2d = []
 
 input.forEach(line => {

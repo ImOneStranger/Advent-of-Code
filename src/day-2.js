@@ -46,23 +46,23 @@ function rewriteString() {
 function calc() {
     for (let i = 0; i < myBeautifulString.length; i++) {
         letter = myBeautifulString[i]
-        let a = 0
+        let colorPosition = 0
         let move = 0
-        if (letter == "r") { a = 0 }
-        else if (letter == "o") { a = 1 }
-        else if (letter == "y") { a = 2 }
-        else if (letter == "g") { a = 3 }
-        else if (letter == "b") { a = 4 }
-        else if (letter == "v") { a = 5 }
+        if (letter == "r") { colorPosition = 0 }
+        else if (letter == "o") { colorPosition = 1 }
+        else if (letter == "y") { colorPosition = 2 }
+        else if (letter == "g") { colorPosition = 3 }
+        else if (letter == "b") { colorPosition = 4 }
+        else if (letter == "v") { colorPosition = 5 }
         for (let i = 0; i < Math.floor(position / 6) + 2; i++) {
-            move = i * 6 + a
+            move = i * 6 + colorPosition
             if (move > position) break
         }
         position = move
     }
 }
-rearrange()
-sortArray()
-rewriteString()
+rearrange() // leave out for part 1
+sortArray() // leave out for part 1
+rewriteString() // leave out for part 1
 calc()
 console.log(position)
